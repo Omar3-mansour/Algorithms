@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Step-by-step sorting simulator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Step-by-step sorting simulator</h1>
+
+  <div class="controls">
+    <select id="algoSelect">
+      <option value="bubble">Bubble Sort</option>
+        <option value="selection">Selection Sort</option>
+          <option value="insertion">Insertion Sort</option>
+    </select>
+
+    <select id="orderSelect">
+      <option value="asc">Ascending</option>
+      <option value="desc">Descending</option>
+    </select>
+
+    <label for="sizeInput">
+      Array size:
+      <input type="number" id="sizeInput" value="8" min="3" max="200" />
+    </label>
+
+    <button type="button" id="startBtn">Start</button>
+    <button type="button" id="nextBtn" disabled>Next Step</button>
+    <button type="button" id="autoBtn" disabled>Autoplay</button>
+  </div>
+
+  <div id="bars"></div>
+
+  <div id="explanation">Select Settings, then press"start"</div>
+
+  <script src="app.js"></script>
+</body>
+</html>
